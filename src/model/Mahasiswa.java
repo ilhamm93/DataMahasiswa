@@ -26,4 +26,13 @@ public class Mahasiswa {
     public void setNama(String nama)   { this.nama = nama; }
     public void setProdi(String prodi) { this.prodi = prodi; }
     public void setIpk(double ipk)     { this.ipk = ipk; }
+    public String getPredikat() {
+    if (ipk >= 3.51) {
+        return "Cumlaude";
+    } else if (ipk >= 3.00) {
+        return "Sangat Memuaskan";
+    } else {
+        return "Memuaskan";
+    }
+}
 }
